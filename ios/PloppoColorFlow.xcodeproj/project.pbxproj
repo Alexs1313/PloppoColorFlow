@@ -8,10 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-PloppoColorFlow.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-PloppoColorFlow.a */; };
+		0E058CBC13A748218871BC4B /* Solway-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2617C0550A964AC984207CF7 /* Solway-Light.ttf */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		3E8FD9173EB247ABB03F7897 /* Solway-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B3B393E66201496C92D4F37F /* Solway-Medium.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		982986A78204480B9B1464A1 /* Solway-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E91AA6880D4E4001B31B9BAA /* Solway-Regular.ttf */; };
+		B4629BCED5E94E69B19E2A65 /* Solway-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3112C6EE2E9E4479BA190605 /* Solway-Bold.ttf */; };
 		B87E4D33626C69EFA5690BAE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		D1A5788F2EE9D8AB000B89C6 /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1A5788E2EE9D8A4000B89C6 /* AVKit.framework */; };
+		D1A578912EE9D8B6000B89C6 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1A578902EE9D8B6000B89C6 /* AVFoundation.framework */; };
+		D1A578932EE9D8BC000B89C6 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1A578922EE9D8BC000B89C6 /* AudioToolbox.framework */; };
+		FEBEF871AFB74B8695A1EF15 /* Solway-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D1BC4056134B4359B5B3AAD0 /* Solway-ExtraBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,11 +27,19 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = PloppoColorFlow/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = PloppoColorFlow/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = PloppoColorFlow/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2617C0550A964AC984207CF7 /* Solway-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Solway-Light.ttf"; path = "../assets/fonts/Solway-Light.ttf"; sourceTree = "<group>"; };
+		3112C6EE2E9E4479BA190605 /* Solway-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Solway-Bold.ttf"; path = "../assets/fonts/Solway-Bold.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-PloppoColorFlow.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PloppoColorFlow.debug.xcconfig"; path = "Target Support Files/Pods-PloppoColorFlow/Pods-PloppoColorFlow.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-PloppoColorFlow.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PloppoColorFlow.release.xcconfig"; path = "Target Support Files/Pods-PloppoColorFlow/Pods-PloppoColorFlow.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-PloppoColorFlow.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-PloppoColorFlow.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = PloppoColorFlow/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = PloppoColorFlow/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B3B393E66201496C92D4F37F /* Solway-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Solway-Medium.ttf"; path = "../assets/fonts/Solway-Medium.ttf"; sourceTree = "<group>"; };
+		D1A5788E2EE9D8A4000B89C6 /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
+		D1A578902EE9D8B6000B89C6 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		D1A578922EE9D8BC000B89C6 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		D1BC4056134B4359B5B3AAD0 /* Solway-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Solway-ExtraBold.ttf"; path = "../assets/fonts/Solway-ExtraBold.ttf"; sourceTree = "<group>"; };
+		E91AA6880D4E4001B31B9BAA /* Solway-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Solway-Regular.ttf"; path = "../assets/fonts/Solway-Regular.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -32,6 +48,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D1A578932EE9D8BC000B89C6 /* AudioToolbox.framework in Frameworks */,
+				D1A578912EE9D8B6000B89C6 /* AVFoundation.framework in Frameworks */,
+				D1A5788F2EE9D8AB000B89C6 /* AVKit.framework in Frameworks */,
 				0C80B921A6F3F58F76C31292 /* libPods-PloppoColorFlow.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -54,6 +73,9 @@
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				D1A578922EE9D8BC000B89C6 /* AudioToolbox.framework */,
+				D1A578902EE9D8B6000B89C6 /* AVFoundation.framework */,
+				D1A5788E2EE9D8A4000B89C6 /* AVKit.framework */,
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
 				5DCACB8F33CDC322A6C60F78 /* libPods-PloppoColorFlow.a */,
 			);
@@ -75,6 +97,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				B75EA15CDCFE43699192BA63 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -87,6 +110,18 @@
 				13B07F961A680F5B00A75B9A /* PloppoColorFlow.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B75EA15CDCFE43699192BA63 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3112C6EE2E9E4479BA190605 /* Solway-Bold.ttf */,
+				D1BC4056134B4359B5B3AAD0 /* Solway-ExtraBold.ttf */,
+				2617C0550A964AC984207CF7 /* Solway-Light.ttf */,
+				B3B393E66201496C92D4F37F /* Solway-Medium.ttf */,
+				E91AA6880D4E4001B31B9BAA /* Solway-Regular.ttf */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
@@ -161,6 +196,11 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				B87E4D33626C69EFA5690BAE /* PrivacyInfo.xcprivacy in Resources */,
+				B4629BCED5E94E69B19E2A65 /* Solway-Bold.ttf in Resources */,
+				FEBEF871AFB74B8695A1EF15 /* Solway-ExtraBold.ttf in Resources */,
+				0E058CBC13A748218871BC4B /* Solway-Light.ttf in Resources */,
+				3E8FD9173EB247ABB03F7897 /* Solway-Medium.ttf in Resources */,
+				982986A78204480B9B1464A1 /* Solway-Regular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -191,9 +231,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-PloppoColorFlow/Pods-PloppoColorFlow-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-PloppoColorFlow/Pods-PloppoColorFlow-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -230,9 +274,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-PloppoColorFlow/Pods-PloppoColorFlow-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-PloppoColorFlow/Pods-PloppoColorFlow-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -273,7 +321,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ploppo.color.flow;
 				PRODUCT_NAME = PloppoColorFlow;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -300,7 +348,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ploppo.color.flow;
 				PRODUCT_NAME = PloppoColorFlow;
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -376,10 +424,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
@@ -448,10 +493,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
