@@ -11,8 +11,8 @@ workflows:
         bundle_identifier: com.ploppo.color.flow
       vars:
         BUNDLE_ID: com.ploppo.color.flow
-        XCODE_WORKSPACE: PibboBubbleFlow.xcworkspace
-        XCODE_SCHEME: PibboBubbleFlow
+        XCODE_WORKSPACE: PloppoColorFlow.xcworkspace
+        XCODE_SCHEME: PloppoColorFlow
         APP_STORE_APPLE_ID: 6756374343
     scripts:
       - name: Install npm dependencies
